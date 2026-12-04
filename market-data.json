@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-30 17:16",
+  "updatedAt": "2026-12-04 09:36",
   "generatedBy": "GitHub Actions / scraper.py",
   "note": "由 GitHub Actions 定期抓取更新，或手动维护。data 为结构化行情基准；signals 为联网抓取的最新报价摘录。",
   "data": [
@@ -567,7 +567,7 @@
   ],
   "signals": [
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "广州·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/kunming4432226.html",
       "text": "日租含8小时/95公里，半日租含4小时/39公里，月租含30天基础服务，台班按8小时/95公里计。",
@@ -576,7 +576,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "广州·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/kunming4432226.html",
       "text": "以9.6米厢车为例，半日租约1271元，全日租约1730元，月租约21,605元/月。",
@@ -585,7 +585,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "广州·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/kunming4432226.html",
       "text": "以9.6米厢车为例，带司机日租约1730元，纯租车日租约1190元，差价约540元。",
@@ -594,7 +594,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "广州·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/kunming4432226.html",
       "text": "9.6米厢车带司机月租约 21,605 元/月 ，适合有固定用车需求的企业客户。",
@@ -603,7 +603,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "广州·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/kunming4432226.html",
       "text": "月租价格约为日租金×15-20天（相较于按日结算约节省25%-40%）。",
@@ -612,7 +612,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/bijie4414281.html",
       "text": "日租含8小时/84公里，半日租含4小时/37公里，月租含30天基础服务，台班按8小时/84公里计。",
@@ -621,7 +621,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/bijie4414281.html",
       "text": "以9.6米厢车为例，半日租约1250元，全日租约1475元，月租约20,433元/月。",
@@ -630,7 +630,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/bijie4414281.html",
       "text": "以9.6米厢车为例，带司机日租约1475元，纯租车日租约890元，差价约585元。",
@@ -639,7 +639,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/bijie4414281.html",
       "text": "9.6米厢车带司机月租约 20,433 元/月 ，适合有固定用车需求的企业客户。",
@@ -648,7 +648,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·带司机货车租赁",
       "url": "https://www.jhx56.cn/djsjhczlJG/bijie4414281.html",
       "text": "月租价格约为日租金×15-20天（相较于按日结算约节省25%-40%）。",
@@ -657,7 +657,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
       "text": "微面约65元/小时起，4.2米约66元/小时，6.8米约74元/小时，9.6米约127元/小时。",
@@ -666,7 +666,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
       "text": "三种计费模式详解 模式一：按小时计费 9.6米厢车 约 127 元/小时 （最低2小时起）。",
@@ -675,7 +675,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
       "text": "模式三：基础套餐 9.6米厢车 套餐 961 元 （含4小时/60公里）。",
@@ -684,7 +684,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
       "text": "模式二：按公里计费 9.6米厢车 约 8 元/公里 （最低50公里起）。",
@@ -693,7 +693,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
       "text": "超出套餐的时长按 51 元/半小时 加收，不足半小时按半小时计。",
@@ -702,7 +702,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·二手货车行情(86货车网)",
       "url": "https://www.86huoche.com/shenzhen/a192687.html",
       "text": "深圳宝安区2023年福田欧曼行星 厢式货车_价格11.8万元-86货车网 城市列表 ┆ 品牌车型 ┆ 免费发布货车出售 ┆ 免费发布求购信息 注册 ┆ 登陆 这里是86货车网，二手货车交易市场欢迎您！",
@@ -711,7 +711,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "深圳·二手货车行情(江淮)",
       "url": "https://www.86huoche.com/shenzhen/a219175.html",
       "text": "深圳龙岗区2020年江淮格尔发 货车_价格6.98万元-86货车网 城市列表 ┆ 品牌车型 ┆ 免费发布货车出售 ┆ 免费发布求购信息 注册 ┆ 登陆 这里是86货车网，二手货车交易市场欢迎您！",
@@ -720,16 +720,16 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "天天拍车·解放J6二手价",
       "url": "https://m.ttpai.cn/zixun/zhishi-900927",
-      "text": "新车报价与二手车保值率全解析 二手车知识 · 06-02 好友卖一辆车，你赚 500 元 爱驰U5开4-5年车况对估价影响多大？",
+      "text": "新车报价与二手车保值率全解析 二手车知识 · 06-02 好友卖一辆车，你赚 500 元 宝骏云海卖给车商和平台哪个报价方式更透明？",
       "scope": "新车价",
       "region": "全国",
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "天天拍车·解放J6二手价",
       "url": "https://m.ttpai.cn/zixun/zhishi-900927",
       "text": "1. J6P重卡保值情况 根据2025年市场数据，解放J6P保值率整体较为坚挺，但受新车价格下行影响， 近半年二手车平均售价下降约2.3万元 。",
@@ -738,7 +738,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "天天拍车·解放J6二手价",
       "url": "https://m.ttpai.cn/zixun/zhishi-900927",
       "text": "新车20.88万起，二手5.2万开走，现在还值多少钱？",
@@ -747,7 +747,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "二手货车估价行情",
       "url": "https://www.ttpai.cn/zixun/by-930303",
       "text": "但货车是挣钱工具， 里程折旧比年限更关键 ，一年跑20万公里和跑5万公里，车况天差地别。",
@@ -756,7 +756,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "二手货车估价行情",
       "url": "https://www.ttpai.cn/zixun/by-930303",
       "text": "使用年限 参考折旧率 20万新车残值估算 1年 15%-20% 16-17万 2年 25%-30% 14-15万 3年 35%-40% 12-13万 4年 45%-50% 10-11万 5年以上 55%以上 9万以下 三、车况细节决定最终差价 同样年份里程的两台车， 车况能差出两三万 。",
@@ -765,7 +765,7 @@
       "scraped": true
     },
     {
-      "date": "2026-11",
+      "date": "2026-12",
       "src": "二手货车估价行情",
       "url": "https://www.ttpai.cn/zixun/by-930303",
       "text": "品牌保有量：保有量大的车配件便宜、好出手，估价能高几千到一万 上牌年份：按每年折旧率算，前三年约15%-20%，之后逐年递减 行驶里程：重卡一年跑15万公里是常态，超过30万公里要扣减 车况：无大事故、原版原漆、发动机无大修是加分项 二、折旧率怎么套用才合理 很多卡友问，二手货车估价有没有公式？",
