@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04 09:36",
+  "updatedAt": "2026-12-07 17:14",
   "generatedBy": "GitHub Actions / scraper.py",
   "note": "由 GitHub Actions 定期抓取更新，或手动维护。data 为结构化行情基准；signals 为联网抓取的最新报价摘录。",
   "data": [
@@ -660,7 +660,7 @@
       "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
-      "text": "微面约65元/小时起，4.2米约66元/小时，6.8米约74元/小时，9.6米约127元/小时。",
+      "text": "微面约55元/小时起，4.2米约68元/小时，6.8米约80元/小时，9.6米约104元/小时。",
       "scope": "口径不明",
       "region": "珠三角",
       "scraped": true
@@ -669,7 +669,7 @@
       "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
-      "text": "三种计费模式详解 模式一：按小时计费 9.6米厢车 约 127 元/小时 （最低2小时起）。",
+      "text": "三种计费模式详解 模式一：按小时计费 9.6米厢车 约 104 元/小时 （最低2小时起）。",
       "scope": "口径不明",
       "region": "珠三角",
       "scraped": true
@@ -678,7 +678,7 @@
       "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
-      "text": "模式三：基础套餐 9.6米厢车 套餐 961 元 （含4小时/60公里）。",
+      "text": "模式二：按公里计费 9.6米厢车 约 12 元/公里 （最低50公里起）。",
       "scope": "口径不明",
       "region": "珠三角",
       "scraped": true
@@ -687,7 +687,7 @@
       "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
-      "text": "模式二：按公里计费 9.6米厢车 约 8 元/公里 （最低50公里起）。",
+      "text": "模式三：基础套餐 9.6米厢车 套餐 928 元 （含4小时/60公里）。",
       "scope": "口径不明",
       "region": "珠三角",
       "scraped": true
@@ -696,7 +696,7 @@
       "date": "2026-12",
       "src": "深圳·货车出租价格",
       "url": "https://shenzhenaiunion.com/wuliu/truckrentps/shenzhen-qingshuihe-203273.html",
-      "text": "超出套餐的时长按 51 元/半小时 加收，不足半小时按半小时计。",
+      "text": "超出套餐的时长按 35 元/半小时 加收，不足半小时按半小时计。",
       "scope": "口径不明",
       "region": "珠三角",
       "scraped": true
@@ -723,7 +723,7 @@
       "date": "2026-12",
       "src": "天天拍车·解放J6二手价",
       "url": "https://m.ttpai.cn/zixun/zhishi-900927",
-      "text": "新车报价与二手车保值率全解析 二手车知识 · 06-02 好友卖一辆车，你赚 500 元 宝骏云海卖给车商和平台哪个报价方式更透明？",
+      "text": "新车报价与二手车保值率全解析 二手车知识 · 06-02 好友卖一辆车，你赚 500 元 宝骏悦也4S店置换和平台卖车哪个到手多？",
       "scope": "新车价",
       "region": "全国",
       "scraped": true
