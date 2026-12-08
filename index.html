@@ -38,7 +38,8 @@
   .stamp{font-size:11.5px;color:var(--muted);background:#fff;border:1px solid var(--border);padding:6px 11px;border-radius:8px}
   .stamp b{color:var(--teal)}
   .grid{display:grid;grid-template-columns:400px 1fr;gap:20px;align-items:start}
-  @media(max-width:1000px){.grid{grid-template-columns:1fr}}
+  @media(max-width:1000px){.grid{grid-template-columns:minmax(0,1fr)}}
+  .grid>div{min-width:0} /* 防止长内容撑破 grid 列 */
   .card{background:var(--card);border:1px solid var(--border);border-radius:14px;box-shadow:var(--shadow);padding:20px 22px;margin-bottom:18px}
   .card h2{font-size:15px;margin:0 0 4px;font-weight:700;display:flex;align-items:center;gap:8px}
   .card h2 .dot{width:8px;height:8px;border-radius:50%;background:var(--primary);display:inline-block}
@@ -106,6 +107,91 @@
   .toast{position:fixed;bottom:26px;left:50%;transform:translateX(-50%);background:#1f2937;color:#fff;
     padding:12px 20px;border-radius:10px;font-size:13px;z-index:100;box-shadow:0 8px 30px rgba(0,0,0,.2);display:none}
   .toast.show{display:block}
+
+  /* ==================== 响应式适配（移动端 / 平板） ==================== */
+  /* 平板：缩小间距，保证两列可读 */
+  @media(max-width:1000px){
+    header{padding:20px}
+    .wrap{padding:18px 20px 48px}
+    .mini-form{grid-template-columns:repeat(2,minmax(0,1fr))}
+  }
+  /* 手机：全面单列 + 触控友好 */
+  @media(max-width:640px){
+    header{padding:16px}
+    header h1{font-size:17px;line-height:1.35}
+    header h1 .badge{display:block;margin:6px 0 0;font-size:10px;width:max-content}
+    header p{font-size:11px;line-height:1.5}
+    .wrap{padding:14px 12px 40px}
+
+    /* 工具栏：标签与按钮各自整行，避免挤压 */
+    .toolbar{gap:10px;margin-bottom:14px}
+    .tabs{width:100%}
+    .tab{flex:1;padding:10px 6px;font-size:12.5px;white-space:nowrap}
+    .actions{width:100%;gap:8px}
+    .actions .stamp{flex:1 1 100%;text-align:center;font-size:10.5px;padding:6px 8px}
+    .actions .btn{flex:1;padding:10px 6px;font-size:12px;white-space:nowrap}
+
+    .card{padding:15px 14px;border-radius:12px;margin-bottom:14px}
+    .card h2{font-size:14px}
+    .card .sub{font-size:11px;margin-bottom:13px}
+    .field{margin-bottom:12px}
+    .field label{font-size:11.5px}
+    /* 输入框/下拉：16px 防止 iOS Safari 自动缩放 */
+    .field select,.field input{font-size:16px;padding:10px 11px}
+    .row2{grid-template-columns:minmax(0,1fr);gap:0}
+    .row2>*{min-width:0}
+    .hint{font-size:10.5px;line-height:1.5}
+    .calc-btn{font-size:15px;padding:14px}
+
+    /* 结果区：价格与统计上下堆叠 */
+    .price-hero{gap:12px}
+    .hero-main,.hero-side{min-width:100%;padding:15px 16px}
+    .hero-main .price{font-size:30px}
+    .hero-main .price small{font-size:13px}
+    .stat{font-size:12px}
+    .advice{font-size:12px;padding:10px 12px}
+
+    /* 表格：允许横向滚动，避免撑破页面 */
+    table{display:block;width:100%;overflow-x:auto;-webkit-overflow-scrolling:touch;font-size:11.5px}
+    th,td{padding:7px 8px;white-space:nowrap}
+    .src{max-width:130px}
+    /* 图表：窄屏可横向滚动，保留标签可读性 */
+    .chart-box svg{min-width:520px}
+    .chart-box{overflow-x:auto;-webkit-overflow-scrolling:touch}
+    .chart-title{font-size:12px}
+    /* 双轨三栏改单列（内联样式需 !important 覆盖） */
+    .dual-grid{grid-template-columns:minmax(0,1fr) !important;gap:10px}
+    .dual-grid>div{padding:8px 0}
+
+    /* 筛选按钮：等宽铺开 */
+    #signalFilter{gap:6px}
+    .sig-filter{flex:1;padding:7px 6px;font-size:11px}
+    .sig-meta{font-size:10.5px;line-height:1.5}
+    .sig-text{font-size:12px;word-break:break-word}
+
+    /* 弹窗：接近全屏，表单单列 */
+    .overlay{padding:0;align-items:flex-end}
+    .modal{max-width:100%;width:100%;max-height:94vh;border-radius:14px 14px 0 0}
+    .modal-hd{padding:14px 16px}
+    .modal-hd h3{font-size:15px}
+    .modal-bd{padding:14px 16px}
+    .modal-ft{padding:12px 16px;gap:8px}
+    .modal-ft .btn{flex:1;padding:11px 6px;font-size:12px}
+    .mini-form{grid-template-columns:minmax(0,1fr);gap:8px;padding:11px}
+    .mini-form label{font-size:10.5px}
+    .mini-form input,.mini-form select{font-size:16px;padding:9px}
+    .note-box{font-size:11px;padding:10px 12px}
+
+    .empty{padding:26px 14px;font-size:12px}
+    .toast{left:12px;right:12px;transform:none;text-align:center;font-size:12px;padding:11px 14px}
+    footer{font-size:11px}
+  }
+  /* 超窄屏（<360px）进一步收紧 */
+  @media(max-width:360px){
+    .tab{font-size:11.5px;padding:9px 3px}
+    .actions .btn{font-size:11px}
+    .hero-main .price{font-size:26px}
+  }
 </style>
 </head>
 <body>
@@ -925,7 +1011,7 @@ function renderResult(d){
       const gapPct=d.dual.newCarPrice>0?(gap/d.dual.newCarPrice*100):0;
       dualHtml='<div class="chart-box"><div class="chart-title">双轨估值交叉验证</div>'+
         '<div style="background:#f8fafc;border:1px solid var(--border);border-radius:10px;padding:14px">'+
-        '<div style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;text-align:center">'+
+        '<div class="dual-grid" style="display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;text-align:center">'+
           '<div><div style="font-size:11px;color:var(--muted)">市场行情法</div>'+
             '<div style="font-size:20px;font-weight:700;color:var(--primary)">'+d.dual.marketPrice.toFixed(2)+'</div>'+
             '<div style="font-size:10.5px;color:var(--muted)">同龄成交价修正</div></div>'+
